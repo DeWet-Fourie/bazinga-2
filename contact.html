@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Bazinga Health and Fitness</title>
+  <meta name="description" content="Bazinga Health and Fitness in Kimberley offers full-body fitness, CrossFit-style training, strength training, weight-loss support, class times, open gym, Showdown events and a strong fitness community." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  
+<header class="topbar">
+  <nav class="nav">
+    <a class="brand" href="index.html" aria-label="Bazinga Health and Fitness home">
+      <img src="assets/logo.png" alt="Bazinga Health and Fitness logo">
+      <div class="brand-name">Bazinga<span>Health & Fitness</span></div>
+    </a>
+    <div class="nav-links">
+      <a class="" href="index.html">Home</a>
+<a class="" href="class-times.html">Class Times</a>
+<a class="" href="about.html">About Us</a>
+<a class="" href="facility.html">Our Facility</a>
+<a class="" href="showdown.html">Showdown</a>
+<a class="active" href="contact.html">Contact</a>
+    </div>
+    <a class="nav-cta" href="https://wa.me/27795277330?text=Hi%20Bazinga%2C%20I%20would%20like%20to%20start%20training." target="_blank">Start Training</a>
+    <button class="menu-btn" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">MENU</button>
+  </nav>
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+<a href="class-times.html">Class Times</a>
+<a href="about.html">About Us</a>
+<a href="facility.html">Our Facility</a>
+<a href="showdown.html">Showdown</a>
+<a href="contact.html">Contact</a>
+    <a href="https://wa.me/27795277330" target="_blank">WhatsApp</a>
+  </div>
+</header>
+
+  <main>
+    
+<section class="page-hero">
+  <div class="container reveal">
+    <div class="eyebrow"><span class="dot"></span> Contact</div>
+    <h1 class="mega">Start with<span>one message.</span></h1>
+    <p class="lead">The site should push one clear action: contact Bazinga and start training.</p>
+  </div>
+</section>
+
+<section class="section wash">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="card contact-card reveal">
+        <h3>Contact Details</h3>
+        <p><b>Phone:</b> +27 79 527 7330</p>
+        <p><b>Email:</b> info@bazingahealthandfitness.com</p>
+        <p><b>Address:</b> 14 Fabricia Road, Fabricia, Kimberley, Northern Cape, 8301 ZA</p>
+        <div class="actions">
+          <a class="btn btn-red" href="https://wa.me/27795277330" target="_blank">WhatsApp Now</a>
+          <a class="btn btn-blue" href="mailto:info@bazingahealthandfitness.com">Email</a>
+          <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=14%20Fabricia%20Road%2C%20Fabricia%2C%20Kimberley" target="_blank">View Larger Map</a>
+        </div>
+      </div>
+
+      <form class="card form reveal" onsubmit="sendMail(event)">
+        <h3>Quick Enquiry</h3>
+        <input id="name" required placeholder="Name *">
+        <input id="email" required type="email" placeholder="Email *">
+        <input id="subject" required placeholder="Subject *">
+        <textarea id="message" required placeholder="Message *"></textarea>
+        <button class="btn btn-red" type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <div class="map-card reveal">
+      <div>
+        <div class="kicker">Find Us</div>
+        <h2 class="title" style="font-size:clamp(34px,5vw,68px)">14 Fabricia Road</h2>
+        <p class="copy" style="margin:auto">Fabricia, Kimberley, Northern Cape, 8301 ZA.</p>
+        <div class="actions" style="justify-content:center">
+          <a class="btn btn-blue" href="https://www.google.com/maps/search/?api=1&query=14%20Fabricia%20Road%2C%20Fabricia%2C%20Kimberley" target="_blank">Open in Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+  <a class="floating-whatsapp" href="https://wa.me/27795277330?text=Hi%20Bazinga%2C%20I%20would%20like%20to%20start%20training." target="_blank">WhatsApp Bazinga</a>
+  <footer class="footer">Copyright © CrossFit Bazinga. All rights reserved. Website concept by Fourie Design.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
